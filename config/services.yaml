@@ -1,4 +1,11 @@
 services:
+  Acriss\AcrissCodeParser: ~
+
   Acriss\AcrissTranslator:
     arguments:
       $translator: '@translator'
+
+  Acriss\AcrissCodeDetails:
+    arguments:
+      $parser: '@Acriss\AcrissCodeParser'
+      $translator: '@Acriss\AcrissTranslator'
